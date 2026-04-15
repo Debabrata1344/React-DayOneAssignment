@@ -1,0 +1,134 @@
+/* global.css */
+
+.footer {
+  background-color: #e5e7eb;
+  text-align: center;
+  padding: 12px;
+  font-size: 14px;
+  color: #333;
+  border-top: 1px solid #ccc;
+}
+
+/* navbar */
+.navbar {
+  background-color: #000e2c; /* dark gray */
+  color: white;
+  padding: 16px;
+  height: 64px;
+
+  display: flex;
+  align-items: center;
+}
+
+.navbar-title {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* sidebar */
+.sidebar {
+  width: 250px;
+  background-color: #1f2937; /* dark gray */
+  color: white;
+  padding: 16px;
+
+  /* full height minus navbar */
+  min-height: calc(100vh - 64px);
+}
+
+.sidebar-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 16px;
+}
+
+.sidebar-list {
+  list-style: none;
+  padding: 0;
+}
+
+.sidebar-item {
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.sidebar-item:hover {
+  color: #9ca3af;
+}
+
+.main-content {
+  flex: 1;
+  padding: 24px;
+  background-color: #111827; /* gray-900 */
+  color: white;
+}
+
+.main-title {
+  font-size: 2.25rem; /* ~ text-4xl */
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.main-subtitle {
+  font-size: 1.125rem; /* ~ text-lg */
+}
+
+.status-footer {
+  background-color: #374151; /* gray-700 */
+  color: white;
+  text-align: center;
+  padding: 8px;
+  font-size: 0.875rem;
+}
+
+/* 🌐 Global App Styles */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f3f4f6;
+}
+
+/* 🧩 Layout spacing */
+.container {
+  padding: 20px;
+}
+
+/* 🔘 Base button style */
+.btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+/* 👑 Admin button */
+.btn-admin {
+  background-color: #16a34a;
+  color: white;
+}
+
+/* 👤 User button */
+.btn-user {
+  background-color: #2563eb;
+  color: white;
+}
+
+/* 🚫 Suspended alert */
+.alert-danger {
+  background-color: #dc2626;
+  color: white;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+/* ✨ Card style */
+.card {
+  background: rgb(17, 16, 16);
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
